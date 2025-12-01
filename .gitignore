@@ -1,0 +1,7 @@
+test/download_models/*/
+test/torch_test/data/
+*.pyc
+*.so
+*.bak
+*.log
+*.tmp
